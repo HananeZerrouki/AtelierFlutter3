@@ -32,6 +32,28 @@ class MainApp extends StatelessWidget {
            Text('Decouvrez comment construire une interface simple et elegante.',
            textAlign: TextAlign.center,
            style: TextStyle(fontSize: 16),),
+SizedBox(height:30),
+Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+children: [
+  ElevatedButton(onPressed: (){print ("Tu as clique sur Commencer.");},
+  style: ElevatedButton.styleFrom(
+        backgroundColor: Colors.green, // Fond vert
+        foregroundColor: Colors.white, // Texte blanc
+      ),
+  child:Text('Commencer')),
+  OutlinedButton(onPressed:(){print("Tu as clique sur En savoir plus.");}, 
+  style: OutlinedButton.styleFrom(
+        backgroundColor: Colors.yellow, // Fond jaune
+        foregroundColor: Colors.black, // Texte noir
+      ),
+  
+  child: Text('En savoir plus'),),
+  TextButton(onPressed: (){print("Tu as clique sur Options.");},
+  style: TextButton.styleFrom(
+    foregroundColor: Colors.red, ),
+  child:Text("Options"),),
+],
+),
            ],
         ),
       ),
